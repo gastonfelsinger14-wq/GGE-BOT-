@@ -1,0 +1,7 @@
+name = "gge-bot-updates"
+main = "worker.js"
+compatibility_date = "2026-12-11"
+
+[[r2_buckets]]
+binding = "GGE_UPDATES"
+bucket_name = "gge-bot-updates"
