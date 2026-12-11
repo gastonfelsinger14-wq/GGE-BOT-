@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/badge/version-1.2.6-c99c43?style=for-the-badge)](#updates)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Espa%C3%B1ol-27364a?style=for-the-badge)](#español)
 
-[🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [❓ FAQ](FAQ.md) · [🇪🇸 Leer en español](#español)
+[🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [❓ FAQ](FAQ.md) · [📋 Feature status](FEATURES.md) · [📝 Changelog](CHANGELOG.md) · [🇪🇸 Leer en español](#español)
 
 <br>
 
@@ -45,7 +45,7 @@ The app checks for releases in the background, shows the version and changelog, 
 
 ## Help
 
-Read the [FAQ](FAQ.md) for setup and update questions. If setup fails, include your Windows version, app version and a screenshot in the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Never include your game password, license key or other private account details.
+See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the [FAQ](FAQ.md) for setup and update questions. If setup fails, include your Windows version, app version and a screenshot in the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Never include your game password, license key or other private account details.
 
 ---
 
@@ -57,7 +57,7 @@ Read the [FAQ](FAQ.md) for setup and update questions. If setup fails, include y
 
 **Una sola interfaz · Windows · Versión 1.2.6**
 
-[🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [❓ FAQ](FAQ.md) · [🇬🇧 English](#gge-bot-desktop)
+[🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [❓ FAQ](FAQ.md) · [📋 Estado](FEATURES.md) · [📝 Cambios](CHANGELOG.md) · [🇬🇧 English](#gge-bot-desktop)
 
 </div>
 
@@ -88,7 +88,7 @@ La app busca versiones nuevas en segundo plano, muestra la versión y sus cambio
 
 ### Ayuda
 
-Consultá las [preguntas frecuentes](FAQ.md) para dudas sobre instalación y actualizaciones. Si falla la configuración, indicá tu versión de Windows, la versión de la app y adjuntá una captura en el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). No publiques tu contraseña, clave de licencia ni otros datos privados.
+Consultá el [estado de las funciones](FEATURES.md), el [registro de cambios](CHANGELOG.md) y las [preguntas frecuentes](FAQ.md). Si falla la configuración, indicá tu versión de Windows, la versión de la app y adjuntá una captura en el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). No publiques tu contraseña, clave de licencia ni otros datos privados.
 
 ---
 
