@@ -22,7 +22,7 @@ GGE Bot Desktop is a Windows application for configuring Goodgame Empire event a
 
 Purchase through Payhip using the link above. Payhip handles checkout and provides the download and a unique license key. Download the ZIP, extract it to a writable folder, and launch the included EXE; no GGE Bot account is required. The app stores account data on that computer, and the distributed package does not contain anyone's saved accounts.
 
-Updates are managed from inside the app. Enter the Payhip license key once in the Updates section; the built-in updater checks for releases, shows the version and changelog, downloads and verifies the file, then asks before restarting to install it. Updates are delivered in the app; no update email is sent. The current release is 1.2.6.
+Updates are managed from inside the app. Enter the Payhip license key once in the Updates section; the built-in updater checks for releases, shows the version and changelog, downloads and verifies the file, then asks before restarting to install it. The current release is 1.2.6.
 
 **Current version: 1.2.6.**
 
@@ -44,7 +44,7 @@ GGE Bot Desktop es una aplicación para Windows que permite configurar automatiz
 
 Compralo en Payhip desde el enlace de arriba. Payhip gestiona el pago y entrega la descarga junto con una clave de licencia única. Descargá el ZIP, descomprimilo en una carpeta con permiso de escritura y abrí el EXE incluido; no hace falta crear una cuenta de GGE Bot. La aplicación guarda los datos en esa computadora y el paquete distribuido no contiene cuentas guardadas de otras personas.
 
-Las actualizaciones se gestionan desde la aplicación. Pegá la clave de licencia de Payhip una sola vez en la sección Actualizaciones; el actualizador integrado busca versiones, muestra los cambios, descarga y verifica el archivo, y pide confirmación antes de reiniciar e instalar. Las actualizaciones se entregan dentro de la aplicación; no se envían avisos por correo. La versión actual es la 1.2.6.
+Las actualizaciones se gestionan desde la aplicación. Pegá la clave de licencia de Payhip una sola vez en la sección Actualizaciones; el actualizador integrado busca versiones, muestra los cambios, descarga y verifica el archivo, y pide confirmación antes de reiniciar e instalar. La versión actual es la 1.2.6.
 
 **Versión actual: 1.2.6.**
 
