@@ -76,3 +76,11 @@ body:
       placeholder: Optional / Opcional
     validations:
       required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic info (optional) / Datos de diagnóstico (opcional)
+      description: If your app version has “Copy diagnostic info”, review the copied text and paste it here. It should not contain logs, names or credentials. / Si tu versión tiene “Copiar diagnóstico”, revisá el texto y pegalo acá. No debería incluir registros, nombres ni credenciales.
+      placeholder: Optional / Opcional
+    validations:
+      required: false
