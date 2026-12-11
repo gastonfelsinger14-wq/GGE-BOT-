@@ -4,6 +4,8 @@
 
 ![GGE Bot Desktop automation library](ggebot%20imgbot/imgbot.png)
 
+![GGE Bot Desktop plugin list and automation categories](ggebot%20imgbot/automation-library.png)
+
 ## English
 
 GGE Bot Desktop is a Windows companion for Goodgame Empire with a guided setup, a multilingual interface, configurable game plugins, and activity logs. Choose your interface language, add your game account and server, then browse the plugin library by category and task.
