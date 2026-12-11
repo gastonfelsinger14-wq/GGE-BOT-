@@ -49,7 +49,7 @@ No. GGE Bot Desktop is an independent project and is not affiliated with Goodgam
 <details>
 <summary>How do I report a bug?</summary>
 
-Use the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Include the app version, Windows version, affected section, what happened and steps to reproduce it. Issues are public: never include passwords, license keys, email addresses or account identifiers.
+Use the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Include the app version, Windows version, affected section, what happened and steps to reproduce it. If your build includes **Copy diagnostic info**, review it and paste it only if useful. Issues are public: never include passwords, license keys, email addresses or account identifiers.
 </details>
 
 ## Español
@@ -101,5 +101,5 @@ No. GGE Bot Desktop es un proyecto independiente y no está afiliado a Goodgame 
 <details>
 <summary>¿Cómo reporto un error?</summary>
 
-Usá el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Indicá la versión de la app y de Windows, la sección afectada, qué pasó y los pasos para reproducirlo. Los issues son públicos: nunca incluyas contraseñas, claves de licencia, correos ni identificadores de cuenta.
+Usá el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Indicá la versión de la app y de Windows, la sección afectada, qué pasó y los pasos para reproducirlo. Si tu compilación incluye **Copiar diagnóstico**, revisá el texto y pegalo solo si sirve. Los issues son públicos: nunca incluyas contraseñas, claves de licencia, correos ni identificadores de cuenta.
 </details>
