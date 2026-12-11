@@ -4,9 +4,7 @@
 
 [Buy and download on Payhip](https://payhip.com/b/VYhu2)
 
-![Illustration of a medieval fortress at dusk](ggebot%20imgbot/castle-banner.png)
-
-![GGE Bot Desktop automation library](ggebot%20imgbot/automation-library.png)
+![GGE Bot Desktop version 1.2.6 event configuration screen](ggebot%20imgbot/gge-bot-v1.2.6.png)
 
 ## English
 
