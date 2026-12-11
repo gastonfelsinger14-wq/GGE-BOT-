@@ -26,7 +26,7 @@
 | --- | --- |
 | Robber Barons, Nomads, Khan, Samurai, Berimond, Foreign Lords, Bloodcrows and Storm Fortresses. | Configure supported commanders, troops, tools, glory flags, timing and attack limits. |
 | 💬 Alliance chat and activity status | 🌀 Rift planner |
-| Follow account activity and use the alliance chat panel. | Review boss phases, tool estimates and warnings for breach arrival windows. Planning aid only; it does not coordinate alliance attacks or withdraw movements automatically. |
+| Follow account activity and use the alliance chat panel. | **Rift planner — in development, not feature complete.** It includes boss phases, tool estimates and warnings for breach arrival windows; behavior may change. Planning aid only; it does not coordinate alliance attacks or withdraw movements automatically. |
 
 ## Get started
 
@@ -69,7 +69,7 @@ If setup fails, include your Windows version, app version and a screenshot in th
 | --- | --- |
 | Barones, Nómadas, Khan, Samuráis, Berimond, Extranjeros, Bloodcrows y fortalezas de Islas. | Configurá comandante, tropas, herramientas, banderas de gloria, tiempos y límites según las opciones disponibles. |
 | 💬 Chat y actividad | 🌀 Planificador de la Fisura |
-| Revisá la actividad de la cuenta y usá el panel de chat de alianza. | Consultá fases de jefes, estimación de herramientas y avisos sobre ventanas de llegada. Sirve para planificar; no coordina ataques de alianza ni retira movimientos automáticamente. |
+| Revisá la actividad de la cuenta y usá el panel de chat de alianza. | **Planificador de la Fisura — en desarrollo, todavía no está al 100 %.** Incluye fases de jefes, estimación de herramientas y avisos sobre ventanas de llegada; su funcionamiento puede cambiar. Sirve para planificar; no coordina ataques de alianza ni retira movimientos automáticamente. |
 
 ### Cómo empezar
 
