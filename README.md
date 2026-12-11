@@ -20,7 +20,9 @@ GGE Bot Desktop is a Windows application for configuring Goodgame Empire event a
 
 ### Download and updates
 
-Purchase through Payhip using the link above. Download the ZIP, extract it to a writable folder, and launch the included EXE. The app stores its data on that computer. Buyers can use their Payhip receipt link to get later versions; the product owner can email buyers when a new version is posted.
+Purchase through Payhip using the link above. Payhip handles checkout and provides the download and a unique license key. Download the ZIP, extract it to a writable folder, and launch the included EXE; no GGE Bot account is required. The app stores account data on that computer, and the distributed package does not contain anyone's saved accounts.
+
+Updates are managed in the app, not by email. Enter the Payhip license key once in the Updates section. When the private update service is enabled, the app checks for new versions in the background, shows the version and changelog, downloads and verifies the update, then asks before restarting to install it. Until that service is enabled for the current release, buyers can get the latest published ZIP from the Payhip product or receipt page.
 
 **Current version: 1.2.6.**
 
@@ -40,7 +42,9 @@ GGE Bot Desktop es una aplicación para Windows que permite configurar automatiz
 
 ### Descarga y actualizaciones
 
-Compralo en Payhip desde el enlace de arriba. Descargá el ZIP, descomprimilo en una carpeta con permiso de escritura y abrí el EXE incluido. La aplicación guarda sus datos en esa computadora. Para obtener versiones nuevas, quienes compraron pueden usar el enlace de descarga del recibo de Payhip; el vendedor puede avisarles por correo cuando publique una versión nueva.
+Compralo en Payhip desde el enlace de arriba. Payhip gestiona el pago y entrega la descarga junto con una clave de licencia única. Descargá el ZIP, descomprimilo en una carpeta con permiso de escritura y abrí el EXE incluido; no hace falta crear una cuenta de GGE Bot. La aplicación guarda los datos en esa computadora y el paquete distribuido no contiene cuentas guardadas de otras personas.
+
+Las actualizaciones se gestionan dentro de la aplicación, no por correo. Pegá la clave de licencia de Payhip una sola vez en la sección Actualizaciones. Cuando el servicio privado de actualizaciones está habilitado, la app busca versiones nuevas en segundo plano, muestra la versión y sus cambios, descarga y verifica el archivo, y luego pide confirmación para reiniciar e instalar. Hasta habilitar el servicio para la versión actual, quienes compraron pueden bajar el ZIP publicado desde el producto o el recibo de Payhip.
 
 **Versión actual: 1.2.6.**
 
