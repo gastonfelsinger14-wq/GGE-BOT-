@@ -1,4 +1,4 @@
-# GGE Bot Desktop
+# GGE Bot Desktop — Automated Attacks for Goodgame Empire
 
 **Get GGE Bot Desktop:** [Buy and download on Payhip](https://payhip.com/b/VYhu2)
 
@@ -8,7 +8,7 @@
 
 ## English
 
-GGE Bot Desktop is a Windows companion for Goodgame Empire with a guided setup, a multilingual interface, configurable game plugins, and activity logs. Choose your interface language, add your game account and server, then browse the plugin library by category and task.
+GGE Bot Desktop is a Windows bot for automated attacks on Goodgame Empire events and fortresses. It includes configurable attack plugins, a guided setup, a multilingual interface, and activity logs. Choose your interface language, add your game account and server, then configure attacks by event and task.
 
 The download is delivered as a ZIP through Payhip. Extract it and launch the included EXE. The app stores its data locally on your computer.
 
@@ -20,7 +20,7 @@ GGE Bot Desktop is an independent project and is not affiliated with Goodgame St
 
 ## Español
 
-GGE Bot Desktop es una aplicación complementaria para Windows con configuración guiada, interfaz en varios idiomas, plugins configurables y registro de actividad. Elegí el idioma, agregá tu cuenta del juego y el servidor; después explorá los plugins por categoría y tarea.
+GGE Bot Desktop es un bot para Windows que automatiza ataques a eventos y fortalezas de Goodgame Empire. Incluye plugins de ataque configurables, configuración guiada, interfaz en varios idiomas y registro de actividad. Elegí el idioma, agregá tu cuenta del juego y el servidor; después configurá los ataques por evento y tarea.
 
 La descarga se entrega como ZIP por Payhip. Descomprimilo y ejecutá el EXE incluido. La aplicación guarda sus datos localmente en tu computadora.
 
