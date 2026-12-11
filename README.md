@@ -45,7 +45,7 @@ The app checks for releases in the background, shows the version and changelog, 
 
 ## Help
 
-If setup fails, include your Windows version, app version and a screenshot when opening a [GitHub issue](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues). Never include your game password, license key or other private account details.
+If setup fails, include your Windows version, app version and a screenshot in the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Never include your game password, license key or other private account details.
 
 ---
 
@@ -88,7 +88,7 @@ La app busca versiones nuevas en segundo plano, muestra la versión y sus cambio
 
 ### Ayuda
 
-Si falla la configuración, indicá tu versión de Windows, la versión de la app y adjuntá una captura al crear un [issue en GitHub](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues). No publiques tu contraseña, clave de licencia ni otros datos privados.
+Si falla la configuración, indicá tu versión de Windows, la versión de la app y adjuntá una captura en el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). No publiques tu contraseña, clave de licencia ni otros datos privados.
 
 ---
 
