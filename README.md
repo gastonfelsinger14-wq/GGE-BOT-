@@ -1,77 +1,95 @@
+<div align="center">
+
 # GGE Bot Desktop
 
-**Goodgame Empire event and fortress automation for Windows · Version 1.2.6**
+### Event and fortress tools for Goodgame Empire
 
-[Purchase and download on Payhip](https://payhip.com/b/VYhu2)
+**One desktop interface · Windows · Version 1.2.6**
+
+[![Windows](https://img.shields.io/badge/platform-Windows-2367d1?style=for-the-badge&logo=windows&logoColor=white)](#get-started)
+[![Version](https://img.shields.io/badge/version-1.2.6-c99c43?style=for-the-badge)](#updates)
+[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Espa%C3%B1ol-27364a?style=for-the-badge)](#español)
+
+[🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [🇪🇸 Leer en español](#español)
+
+<br>
 
 ![GGE Bot Desktop event configuration screen](ggebot%20imgbot/gge-bot-v1.2.6.png)
 
-GGE Bot Desktop brings event automations, account status, alliance chat and a Rift planner into one Windows interface. This GitHub page explains the product and setup. **The installable app is delivered through Payhip; the GitHub source-code ZIP is not the app installer.**
+</div>
+
+> This GitHub repository contains project files and documentation. **The ready-to-run Windows app is downloaded from Payhip**, not from GitHub's **Code → Download ZIP** menu.
+
+## What’s inside
+
+| ⚔️ Event and fortress tools | 🧭 One desktop workspace |
+| --- | --- |
+| Robber Barons, Nomads, Khan, Samurai, Berimond, Foreign Lords, Bloodcrows and Storm Fortresses. | Configure supported commanders, troops, tools, glory flags, timing and attack limits. |
+| 💬 Alliance chat and activity status | 🌀 Rift planner |
+| Follow account activity and use the alliance chat panel. | Review boss phases, tool estimates and warnings for breach arrival windows. Planning aid only; it does not coordinate alliance attacks or withdraw movements automatically. |
 
 ## Get started
 
-1. **Open the [Payhip product page](https://payhip.com/b/VYhu2)** and complete checkout.
-2. **Download the product ZIP from Payhip.** GitHub's **Code → Download ZIP** contains project files, not the ready-to-run app.
-3. **Extract the ZIP** into a folder where your Windows account can write files. Keep the EXE and its accompanying files together.
-4. **Launch the included EXE.** Choose your language, add your Goodgame Empire account and select its game server. No GGE Bot sign-up is needed.
-5. **Choose an automation** from the main screen, open its settings, review the options and start it when ready.
-6. **Set up updates once:** enter the Payhip license key in the app's Updates section. The app checks for releases, downloads and verifies them, then asks you to restart and install.
+1. **[Purchase the app on Payhip](https://payhip.com/b/VYhu2).** Payhip provides the product download and license key.
+2. **Download the product ZIP from Payhip.** GitHub's **Code → Download ZIP** is the project source, not the app installer.
+3. **Extract the ZIP** to a folder where your Windows account can write files. Keep the EXE and its accompanying files together.
+4. **Launch the included EXE.** Choose a language, add your Goodgame Empire account and select the game server. No GGE Bot sign-up is required.
+5. **Choose a tool, review its settings, and start it** when you are ready.
+6. **Enable updates once:** enter the Payhip license key in the app's **Updates** section.
 
-Your account data is stored locally on that computer. The distributed package does not include another player's saved account data. Keep your purchase license key private.
-
-## Features
-
-- Event and fortress automations for Robber Barons, Nomads, Khan, Samurai, Berimond, Foreign Lords, Bloodcrows and Storm Fortresses.
-- Plugin settings for commanders, troop types, tools, glory flags, timing and attack limits where supported.
-- Account activity and status, plus an alliance chat panel.
-- Rift planner with boss phases, tool estimates and warnings for breach arrival windows. It helps plan and monitor; it does not automatically coordinate alliance attacks or withdraw movements.
-- English and Spanish interface, with more translations being added.
+Account data is stored locally on your computer. The distributed package does not include another player's saved account data. Keep your license key private.
 
 ## Updates
 
-Enter your Payhip license key once in **Updates**. The app checks for new releases in the background, displays the version and changelog, downloads and verifies the update, and waits for your confirmation to restart and install it. You do not need a Cloudflare account. Current version: **1.2.6**.
+The app checks for releases in the background, shows the version and changelog, downloads and verifies the update, then asks you to confirm before restarting and installing it. You do not need a Cloudflare account.
 
 ## Help
 
-If setup fails, include your Windows version, app version and a screenshot of the error when opening a GitHub issue. Never include your game password, license key or other private account details.
-
-GGE Bot Desktop is an independent project and is not affiliated with Goodgame Studios.
+If setup fails, include your Windows version, app version and a screenshot when opening a [GitHub issue](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues). Never include your game password, license key or other private account details.
 
 ---
 
 ## Español
 
-**Automatizaciones de eventos y fortalezas de Goodgame Empire para Windows · Versión 1.2.6**
+<div align="center">
 
-[Comprar y descargar en Payhip](https://payhip.com/b/VYhu2)
+### Herramientas de eventos y fortalezas para Goodgame Empire
 
-GGE Bot Desktop reúne automatizaciones de eventos, estado de cuenta, chat de alianza y un planificador de la Fisura en una sola interfaz para Windows. **La aplicación lista para instalar se descarga desde Payhip; el ZIP del código fuente de GitHub no es el instalador.**
+**Una sola interfaz · Windows · Versión 1.2.6**
 
-### Cómo empezar
+[🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [🇬🇧 English](#gge-bot-desktop)
 
-1. **Entrá a la [página del producto en Payhip](https://payhip.com/b/VYhu2)** y completá la compra.
-2. **Descargá el ZIP del producto desde Payhip.** La opción **Code → Download ZIP** de GitHub contiene archivos del proyecto, no la aplicación lista para usar.
-3. **Descomprimí el ZIP** en una carpeta donde Windows te permita guardar archivos. Mantené juntos el EXE y los archivos que lo acompañan.
-4. **Abrí el EXE incluido.** Elegí el idioma, agregá tu cuenta de Goodgame Empire y seleccioná el servidor del juego. No hace falta registrarse en GGE Bot.
-5. **Elegí una automatización** en la pantalla principal, abrí su configuración, revisá las opciones e iniciála cuando quieras.
-6. **Configurá las actualizaciones una sola vez:** ingresá la clave de licencia de Payhip en la sección Actualizaciones. La app busca versiones, descarga y verifica los archivos, y te pide confirmar antes de reiniciar e instalar.
+</div>
 
-Los datos de tu cuenta se guardan localmente en esa computadora. El paquete distribuido no incluye datos guardados de otras personas. Mantené privada tu clave de compra.
+> Este repositorio de GitHub contiene archivos del proyecto y documentación. **La aplicación para Windows se descarga desde Payhip**; la opción **Code → Download ZIP** de GitHub no es el instalador.
 
 ### Funciones
 
-- Automatizaciones para barones, Nómadas, Khan, Samuráis, Berimond, Extranjeros, Bloodcrows y fortalezas de Islas.
-- Configuración de comandante, tipo de tropas, herramientas, banderas de gloria, tiempos y límites de ataques, según cada plugin.
-- Actividad y estado de cuenta, además de un panel de chat de alianza.
-- Planificador de la Fisura con fases de jefes, estimación de herramientas y avisos sobre ventanas de llegada. Ayuda a planificar y monitorear; no coordina ataques de alianza ni retira movimientos automáticamente.
-- Interfaz en español e inglés; se están agregando más traducciones.
+| ⚔️ Eventos y fortalezas | 🧭 Todo en un mismo lugar |
+| --- | --- |
+| Barones, Nómadas, Khan, Samuráis, Berimond, Extranjeros, Bloodcrows y fortalezas de Islas. | Configurá comandante, tropas, herramientas, banderas de gloria, tiempos y límites según las opciones disponibles. |
+| 💬 Chat y actividad | 🌀 Planificador de la Fisura |
+| Revisá la actividad de la cuenta y usá el panel de chat de alianza. | Consultá fases de jefes, estimación de herramientas y avisos sobre ventanas de llegada. Sirve para planificar; no coordina ataques de alianza ni retira movimientos automáticamente. |
+
+### Cómo empezar
+
+1. **[Comprá la aplicación en Payhip](https://payhip.com/b/VYhu2).** Payhip te entrega la descarga y la clave de licencia.
+2. **Descargá el ZIP del producto desde Payhip.** **Code → Download ZIP** en GitHub baja el código del proyecto, no la aplicación.
+3. **Descomprimí el ZIP** en una carpeta donde Windows te permita guardar archivos. Mantené juntos el EXE y los archivos que lo acompañan.
+4. **Abrí el EXE incluido.** Elegí el idioma, agregá tu cuenta de Goodgame Empire y seleccioná el servidor. No hace falta registrarse en GGE Bot.
+5. **Elegí una herramienta, revisá su configuración e iniciála** cuando quieras.
+6. **Configurá las actualizaciones una sola vez:** ingresá la clave de Payhip en la sección **Actualizaciones**.
+
+Los datos de tu cuenta se guardan localmente en tu computadora. El paquete distribuido no contiene datos guardados de otras personas. Mantené privada tu clave de licencia.
 
 ### Actualizaciones
 
-Ingresá la clave de Payhip una vez en **Actualizaciones**. La app busca versiones nuevas en segundo plano, muestra la versión y sus cambios, descarga y verifica la actualización, y espera tu confirmación para reiniciar e instalarla. No necesitás una cuenta de Cloudflare. Versión actual: **1.2.6**.
+La app busca versiones nuevas en segundo plano, muestra la versión y sus cambios, descarga y verifica la actualización, y te pide confirmar antes de reiniciar e instalarla. No necesitás una cuenta de Cloudflare.
 
 ### Ayuda
 
-Si algo falla durante la instalación, indicá tu versión de Windows, la versión de la app y adjuntá una captura del error al abrir un issue en GitHub. Nunca publiques tu contraseña del juego, clave de licencia ni datos privados.
+Si falla la configuración, indicá tu versión de Windows, la versión de la app y adjuntá una captura al crear un [issue en GitHub](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues). No publiques tu contraseña, clave de licencia ni otros datos privados.
 
-GGE Bot Desktop es un proyecto independiente y no está afiliado a Goodgame Studios.
+---
+
+GGE Bot Desktop is an independent project and is not affiliated with Goodgame Studios. / GGE Bot Desktop es un proyecto independiente y no está afiliado a Goodgame Studios.
