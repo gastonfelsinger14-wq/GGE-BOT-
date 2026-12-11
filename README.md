@@ -18,7 +18,7 @@
 
 </div>
 
-> This GitHub repository contains project files and documentation. **The ready-to-run Windows app is downloaded from Payhip**, not from GitHub's **Code → Download ZIP** menu.
+> This GitHub page is for product information, documentation and bug reports. **The ready-to-run Windows app is downloaded from Payhip**; GitHub's **Code → Download ZIP** is not the product installer.
 
 ## What’s inside
 
@@ -61,7 +61,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 </div>
 
-> Este repositorio de GitHub contiene archivos del proyecto y documentación. **La aplicación para Windows se descarga desde Payhip**; la opción **Code → Download ZIP** de GitHub no es el instalador.
+> Esta página de GitHub sirve para consultar información, documentación y reportar errores. **La aplicación para Windows se descarga desde Payhip**; **Code → Download ZIP** de GitHub no es el instalador del producto.
 
 ### Funciones
 
