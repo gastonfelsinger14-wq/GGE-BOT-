@@ -1,0 +1,78 @@
+name: Bug report / Reportar un error
+description: Report a reproducible problem in GGE Bot Desktop / Informá un problema reproducible
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **English:** Please report one problem per issue. Remove private information before submitting.
+
+        **Español:** Reportá un problema por issue. Quitá cualquier dato privado antes de enviarlo.
+
+        **Never include game passwords, Payhip license keys, email addresses, payment details, or account identifiers. Issues are public.**
+
+        **Nunca incluyas contraseñas del juego, claves de Payhip, correos, datos de pago ni identificadores de cuenta. Los issues son públicos.**
+  - type: input
+    id: app-version
+    attributes:
+      label: App version / Versión de la app
+      description: "For example: 1.2.6 / Por ejemplo: 1.2.6"
+      placeholder: 1.2.6
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version / Versión de Windows
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Sección
+      options:
+        - Account setup / Cuenta y conexión
+        - Events and attacks / Eventos y ataques
+        - Fortresses / Fortalezas
+        - Alliance chat / Chat de alianza
+        - Rift planner / Planificador de la Fisura
+        - Updates / Actualizaciones
+        - Other / Otro
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened? / ¿Qué pasó?
+      description: Describe the problem and include the exact error text if available. / Describí el problema e incluí el mensaje exacto si aparece.
+      placeholder: A clear, short description / Una descripción breve y clara
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / Pasos para reproducirlo
+      description: What did you click or configure before the problem? / ¿Qué hiciste antes de que apareciera el problema?
+      placeholder: |
+        1. Open… / Abrir…
+        2. Select… / Elegir…
+        3. See error / Ver el error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / Resultado esperado
+      placeholder: What should have happened? / ¿Qué debería haber pasado?
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshot or extra details / Captura u otros detalles
+      description: Attach a screenshot after submitting, if useful. Hide account names and private data first. / Si sirve, adjuntá una captura después de enviar. Ocultá nombres y datos privados.
+      placeholder: Optional / Opcional
+    validations:
+      required: false
