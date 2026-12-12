@@ -1,5 +1,29 @@
 # Changelog · Registro de cambios
 
+## Version 1.2.8
+
+- Selecting event settings scrolls the configuration panel to its heading and brings it into view when needed.
+
+## Version 1.2.7
+
+- Kept event selection and event-specific settings together in the desktop workspace, with a clearer responsive list and configuration panel.
+- Protected first-party JavaScript inside the desktop package with conservative obfuscation; the original source remains separate.
+- Refreshes the official server list at startup and falls back to the cached list when the service is unavailable.
+- Shows a clear hint when the selected server cannot find the player name.
+- Includes the latest local diagnostics, activity and plugin fixes in the release build.
+
+## Versión 1.2.8
+
+- Al elegir la configuración de un evento, el panel vuelve al encabezado y se desplaza a la vista si hace falta.
+
+## Versión 1.2.7
+
+- Se mantuvieron la selección del evento y sus ajustes en el mismo espacio, con una lista y un panel de configuración más claros y adaptables.
+- Se ofuscó de forma conservadora el JavaScript propio dentro del paquete de escritorio; el código fuente original permanece separado.
+- Actualiza la lista oficial de servidores al iniciar y usa la copia local si el servicio no está disponible.
+- Muestra una indicación clara cuando el servidor elegido no encuentra el nombre del jugador.
+- La compilación incluye los arreglos locales recientes de diagnóstico, actividad y plugins.
+
 ## Unreleased · Próxima versión
 
 - Added an opt-in diagnostic report that copies limited app/device details to the clipboard. It does not include logs or credentials and is not sent automatically.
