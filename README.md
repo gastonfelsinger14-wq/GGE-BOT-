@@ -20,6 +20,8 @@
 
 > This GitHub page is for product information, documentation and bug reports. **The ready-to-run Windows app is downloaded from Payhip**; GitHub's **Code → Download ZIP** is not the product installer.
 
+**One-time payment · Keep it permanently · Updates included · No subscription**
+
 ## What’s inside
 
 | ⚔️ Event and fortress tools | 🧭 One desktop workspace |
@@ -30,7 +32,7 @@
 
 ## Get started
 
-1. **[Purchase the app on Payhip](https://payhip.com/b/VYhu2).** Payhip provides the product download and license key.
+1. **[Purchase the app on Payhip](https://payhip.com/b/VYhu2).** Pay once for permanent access to the app and its included updates; there is no recurring subscription. Payhip provides the product download and license key.
 2. **Download the product ZIP from Payhip.** GitHub's **Code → Download ZIP** is the project source, not the app installer.
 3. **Extract the ZIP** to a folder where your Windows account can write files. The desktop download contains one self-contained EXE; keep it in that folder so its local data stays together.
 4. **Launch the included EXE.** Choose a language, add your Goodgame Empire account and select the game server. No GGE Bot sign-up is required.
@@ -41,7 +43,7 @@ Account data is stored locally on your computer. The distributed package does no
 
 ## Updates
 
-The app checks for releases in the background, shows the version and changelog, downloads and verifies the update, then asks you to confirm before restarting and installing it. You do not need a Cloudflare account.
+Your one-time purchase includes future app updates at no extra charge. Enter the Payhip license key once; the app checks for releases in the background, shows the version and changelog, downloads and verifies the update, then asks you to confirm before restarting and installing it. You do not need a Cloudflare account or a subscription.
 
 ## Help
 
@@ -63,6 +65,8 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 > Esta página de GitHub sirve para consultar información, documentación y reportar errores. **La aplicación para Windows se descarga desde Payhip**; **Code → Download ZIP** de GitHub no es el instalador del producto.
 
+**Un solo pago · Acceso permanente · Actualizaciones incluidas · Sin suscripción**
+
 ### Funciones
 
 | ⚔️ Eventos y fortalezas | 🧭 Todo en un mismo lugar |
@@ -73,7 +77,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 ### Cómo empezar
 
-1. **[Comprá la aplicación en Payhip](https://payhip.com/b/VYhu2).** Payhip te entrega la descarga y la clave de licencia.
+1. **[Comprá la aplicación en Payhip](https://payhip.com/b/VYhu2).** Pagás una sola vez y conservás el acceso a la aplicación y sus actualizaciones incluidas; no hay suscripción recurrente. Payhip te entrega la descarga y la clave de licencia.
 2. **Descargá el ZIP del producto desde Payhip.** **Code → Download ZIP** en GitHub baja el código del proyecto, no la aplicación.
 3. **Descomprimí el ZIP** en una carpeta donde Windows te permita guardar archivos. La descarga de escritorio contiene un solo EXE; mantenelo en esa carpeta para que sus datos locales queden junto a la aplicación.
 4. **Abrí el EXE incluido.** Elegí el idioma, agregá tu cuenta de Goodgame Empire y seleccioná el servidor. No hace falta registrarse en GGE Bot.
@@ -84,7 +88,7 @@ Los datos de tu cuenta se guardan localmente en tu computadora. El paquete distr
 
 ### Actualizaciones
 
-La app busca versiones nuevas en segundo plano, muestra la versión y sus cambios, descarga y verifica la actualización, y te pide confirmar antes de reiniciar e instalarla. No necesitás una cuenta de Cloudflare.
+La compra incluye futuras actualizaciones sin costo adicional. Ingresá la clave de Payhip una sola vez; la app busca versiones nuevas, muestra sus cambios, descarga y verifica la actualización, y te pide confirmar antes de reiniciar e instalarla. No necesitás una cuenta de Cloudflare ni una suscripción.
 
 ### Ayuda
 
