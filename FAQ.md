@@ -115,3 +115,47 @@ No. GGE Bot Desktop es un proyecto independiente y no está afiliado a Goodgame 
 
 Usá el [formulario para reportar bugs](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml). Indicá la versión de la app y de Windows, la sección afectada, qué pasó y los pasos para reproducirlo. Si tu compilación incluye **Copiar diagnóstico**, revisá el texto y pegalo solo si sirve. Los issues son públicos: nunca incluyas contraseñas, claves de licencia, correos ni identificadores de cuenta.
 </details>
+
+## Deutsch
+
+<details>
+<summary>Ist es ein einmaliger Kauf?</summary>
+
+Ja. Du zahlst einmal und behältst den Zugriff auf die App. Zukünftige Updates sind ohne zusätzliche Kosten enthalten; es gibt kein Abo. Gib den Payhip-Lizenzschlüssel einmal unter **Updates** ein, damit die App nach neuen Versionen suchen kann. [Produktseite auf Payhip](https://payhip.com/b/VYhu2).
+</details>
+
+## Polski
+
+<details>
+<summary>Czy to jednorazowy zakup?</summary>
+
+Tak. Płacisz raz i zachowujesz dostęp do aplikacji. Przyszłe aktualizacje są wliczone w cenę; nie ma abonamentu. Wpisz klucz licencyjny Payhip raz w sekcji **Aktualizacje**, aby aplikacja mogła sprawdzać nowe wersje. [Strona produktu w Payhip](https://payhip.com/b/VYhu2).
+</details>
+
+## Türkçe
+
+<details>
+<summary>Bu tek seferlik bir satın alma mı?</summary>
+
+Evet. Bir kez ödeme yaparsın ve uygulamaya kalıcı erişimin olur. Gelecek güncellemeler ek ücret olmadan dahildir; abonelik yoktur. Uygulamanın yeni sürümleri denetlemesi için Payhip lisans anahtarını **Güncellemeler** bölümüne bir kez gir. [Payhip ürün sayfası](https://payhip.com/b/VYhu2).
+</details>
+
+## Čeština
+
+<details>
+<summary>Jde o jednorázový nákup?</summary>
+
+Ano. Zaplatíš jednou a přístup k aplikaci ti zůstane. Budoucí aktualizace jsou zahrnuty bez dalších poplatků; předplatné se neopakuje. Pro kontrolu nových verzí zadej licenční klíč Payhip jednou v části **Aktualizace**. [Stránka produktu na Payhip](https://payhip.com/b/VYhu2).
+</details>
+
+## العربية
+
+<div dir="rtl" align="right">
+
+<details>
+<summary>هل يتم الدفع مرة واحدة فقط؟</summary>
+
+نعم. تدفع مرة واحدة ويظل وصولك إلى التطبيق متاحًا. التحديثات المستقبلية مشمولة دون رسوم إضافية، ولا يوجد اشتراك متكرر. أدخل مفتاح ترخيص Payhip مرة واحدة في قسم **التحديثات** ليتمكن التطبيق من التحقق من الإصدارات الجديدة. [صفحة المنتج على Payhip](https://payhip.com/b/VYhu2).
+</details>
+
+</div>
