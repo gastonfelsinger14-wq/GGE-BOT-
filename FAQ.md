@@ -5,6 +5,12 @@ Answers about purchase, setup, updates, privacy and support.
 ## English
 
 <details>
+<summary>Is this a one-time purchase?</summary>
+
+Yes. Pay once for permanent access to the app; future updates are included at no extra charge. There is no recurring subscription. Enter the Payhip license key once in **Updates** to enable update checks.
+</details>
+
+<details>
 <summary>Where do I get the app?</summary>
 
 Purchase and download it from the [Payhip product page](https://payhip.com/b/VYhu2). The **Code → Download ZIP** button on GitHub downloads project source files, not the ready-to-run app.
@@ -55,6 +61,12 @@ Use the [bug report form](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issue
 ## Español
 
 Respuestas sobre compra, instalación, actualizaciones, privacidad y soporte.
+
+<details>
+<summary>¿Se paga una sola vez?</summary>
+
+Sí. Pagás una sola vez y conservás el acceso a la aplicación; las futuras actualizaciones están incluidas sin costo adicional. No hay suscripción recurrente. Ingresá la clave de Payhip una sola vez en **Actualizaciones** para habilitar la búsqueda de versiones nuevas.
+</details>
 
 <details>
 <summary>¿Dónde descargo la aplicación?</summary>
