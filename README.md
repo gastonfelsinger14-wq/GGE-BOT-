@@ -4,10 +4,10 @@
 
 ### Event and fortress tools for Goodgame Empire
 
-**One desktop interface · Windows · Version 1.2.8**
+**One desktop interface · Windows · Version 1.2.9**
 
 [![Windows](https://img.shields.io/badge/platform-Windows-2367d1?style=for-the-badge&logo=windows&logoColor=white)](#get-started)
-[![Version](https://img.shields.io/badge/version-1.2.8-c99c43?style=for-the-badge)](#updates)
+[![Version](https://img.shields.io/badge/version-1.2.9-c99c43?style=for-the-badge)](#updates)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Espa%C3%B1ol-27364a?style=for-the-badge)](#español)
 
 [🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [❓ FAQ](FAQ.md) · [📋 Feature status](FEATURES.md) · [📝 Changelog](CHANGELOG.md) · [🇪🇸 Leer en español](#español)
@@ -55,7 +55,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 ### Herramientas de eventos y fortalezas para Goodgame Empire
 
-**Una sola interfaz · Windows · Versión 1.2.8**
+**Una sola interfaz · Windows · Versión 1.2.9**
 
 [🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [❓ FAQ](FAQ.md) · [📋 Estado](FEATURES.md) · [📝 Cambios](CHANGELOG.md) · [🇬🇧 English](#gge-bot-desktop)
 
