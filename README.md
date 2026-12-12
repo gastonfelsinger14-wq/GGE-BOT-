@@ -4,10 +4,10 @@
 
 ### Event and fortress tools for Goodgame Empire
 
-**One desktop interface · Windows · Version 1.2.6**
+**One desktop interface · Windows · Version 1.2.7**
 
 [![Windows](https://img.shields.io/badge/platform-Windows-2367d1?style=for-the-badge&logo=windows&logoColor=white)](#get-started)
-[![Version](https://img.shields.io/badge/version-1.2.6-c99c43?style=for-the-badge)](#updates)
+[![Version](https://img.shields.io/badge/version-1.2.7-c99c43?style=for-the-badge)](#updates)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Espa%C3%B1ol-27364a?style=for-the-badge)](#español)
 
 [🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [❓ FAQ](FAQ.md) · [📋 Feature status](FEATURES.md) · [📝 Changelog](CHANGELOG.md) · [🇪🇸 Leer en español](#español)
@@ -32,7 +32,7 @@
 
 1. **[Purchase the app on Payhip](https://payhip.com/b/VYhu2).** Payhip provides the product download and license key.
 2. **Download the product ZIP from Payhip.** GitHub's **Code → Download ZIP** is the project source, not the app installer.
-3. **Extract the ZIP** to a folder where your Windows account can write files. Keep the EXE and its accompanying files together.
+3. **Extract the ZIP** to a folder where your Windows account can write files. The desktop download contains one self-contained EXE; keep it in that folder so its local data stays together.
 4. **Launch the included EXE.** Choose a language, add your Goodgame Empire account and select the game server. No GGE Bot sign-up is required.
 5. **Choose a tool, review its settings, and start it** when you are ready.
 6. **Enable updates once:** enter the Payhip license key in the app's **Updates** section.
@@ -55,7 +55,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 ### Herramientas de eventos y fortalezas para Goodgame Empire
 
-**Una sola interfaz · Windows · Versión 1.2.6**
+**Una sola interfaz · Windows · Versión 1.2.7**
 
 [🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [❓ FAQ](FAQ.md) · [📋 Estado](FEATURES.md) · [📝 Cambios](CHANGELOG.md) · [🇬🇧 English](#gge-bot-desktop)
 
@@ -75,7 +75,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 1. **[Comprá la aplicación en Payhip](https://payhip.com/b/VYhu2).** Payhip te entrega la descarga y la clave de licencia.
 2. **Descargá el ZIP del producto desde Payhip.** **Code → Download ZIP** en GitHub baja el código del proyecto, no la aplicación.
-3. **Descomprimí el ZIP** en una carpeta donde Windows te permita guardar archivos. Mantené juntos el EXE y los archivos que lo acompañan.
+3. **Descomprimí el ZIP** en una carpeta donde Windows te permita guardar archivos. La descarga de escritorio contiene un solo EXE; mantenelo en esa carpeta para que sus datos locales queden junto a la aplicación.
 4. **Abrí el EXE incluido.** Elegí el idioma, agregá tu cuenta de Goodgame Empire y seleccioná el servidor. No hace falta registrarse en GGE Bot.
 5. **Elegí una herramienta, revisá su configuración e iniciála** cuando quieras.
 6. **Configurá las actualizaciones una sola vez:** ingresá la clave de Payhip en la sección **Actualizaciones**.
