@@ -1,5 +1,9 @@
 # Changelog · Registro de cambios
 
+## Version 1.2.9
+
+- Fixed the update helper when the desktop process has already exited before the installer starts.
+
 ## Version 1.2.8
 
 - Selecting event settings scrolls the configuration panel to its heading and brings it into view when needed.
@@ -11,6 +15,10 @@
 - Refreshes the official server list at startup and falls back to the cached list when the service is unavailable.
 - Shows a clear hint when the selected server cannot find the player name.
 - Includes the latest local diagnostics, activity and plugin fixes in the release build.
+
+## Versión 1.2.9
+
+- Corregida la instalación de actualizaciones cuando la aplicación ya se cerró antes de que arranque el instalador auxiliar.
 
 ## Versión 1.2.8
 
