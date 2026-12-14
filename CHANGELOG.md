@@ -1,5 +1,13 @@
 # Changelog · Registro de cambios
 
+## Version 1.3.2
+
+- Berimond Invasion now checks the fresh server target data before sending an attack and rejects targets outside the selected faction.
+
+## Versión 1.3.2
+
+- Berimond Invasion ahora comprueba los datos frescos del objetivo antes de enviar el ataque y descarta campamentos que no sean del bando elegido.
+
 ## Version 1.3.1
 
 - Enforced the selected Bear/Lion faction again immediately before sending each attack.
