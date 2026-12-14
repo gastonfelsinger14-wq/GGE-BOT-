@@ -1,5 +1,27 @@
 # Changelog · Registro de cambios
 
+## Version 1.3.1
+
+- Enforced the selected Bear/Lion faction again immediately before sending each attack.
+- Logs now show the camp counts by faction and identify the chosen side on each attack.
+
+## Versión 1.3.1
+
+- Se volvió a verificar el bando elegido justo antes de enviar cada ataque.
+- Los registros muestran cuántos campamentos hay de cada bando e identifican el objetivo de cada ataque.
+
+## Version 1.3.0
+
+- Added Bear/Lion camp selection and faster respawn scans to Berimond Invasion.
+- Reused the pending player profile lookup to prevent duplicate gpi listeners.
+- Added event and target scan status to Berimond logs.
+
+## Versión 1.3.0
+
+- Se agregó la selección entre campamentos de osos y leones y la detección más rápida de reapariciones.
+- Se comparte la consulta del perfil del jugador para evitar listeners gpi duplicados.
+- Se agregó información del evento y del mapa a los registros del plugin.
+
 ## Version 1.2.9
 
 - Fixed the update helper when the desktop process has already exited before the installer starts.
