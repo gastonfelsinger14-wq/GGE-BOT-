@@ -16,6 +16,10 @@
 
 ![GGE Bot Desktop event configuration screen](ggebot%20imgbot/gge-bot-v1.2.6.png)
 
+![GGE Bot Desktop automation catalog](ggebot%20imgbot/automation-catalog.png)
+
+*Browse the automation catalog and event tools in one workspace.*
+
 </div>
 
 > This GitHub page is for product information, documentation and bug reports. **The ready-to-run Windows app is downloaded from Payhip**; GitHub's **Code → Download ZIP** is not the product installer.
