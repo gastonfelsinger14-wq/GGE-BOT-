@@ -1,5 +1,19 @@
 # Changelog · Registro de cambios
 
+## Version 1.3.4
+
+- Foreign Lords and Bloodcrows use siege tools in wave one and optional glory flags from wave two. Each sector prioritizes the wall and either the moat or shields based on the spy report.
+- When melee defenders outnumber ranged defenders by at least two to one, the bot prioritizes the moat. Otherwise it prioritizes shields. The log shows the choice and remaining defenses.
+- Optional +3 war wagon requires a level 4 workshop, available stock and enough troops. Other Sceat tools and grappling hooks stay excluded.
+- The three extra waves can carry glory flags if enabled and in stock. The total depends on tool capacity.
+
+## Versión 1.3.4
+
+- Extranjeros y Cuervos usan asedio en la primera oleada y banderas opcionales desde la segunda. Cada sector prioriza el muro y elige foso o escudos según el informe.
+- Si hay al menos dos defensores cuerpo a cuerpo por cada defensor a distancia, el bot prioriza el foso. En los demás casos prioriza los escudos. El registro indica la decisión y las defensas pendientes.
+- El carro opcional de +3 oleadas requiere taller de nivel 4, existencias y tropas suficientes. Los ganchos y las demás herramientas Sceat quedan excluidos.
+- Las tres oleadas adicionales pueden llevar banderas si están activadas y hay existencias. La cantidad depende de la capacidad de herramientas.
+
 ## Version 1.3.3
 
 - Corrected Berimond Invasion troop counts in the activity log; the count now comes from the submitted formation.

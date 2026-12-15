@@ -4,10 +4,10 @@
 
 ### Event and fortress tools for Goodgame Empire
 
-**One desktop interface · Windows · Version 1.3.3**
+**One desktop interface · Windows · Version 1.3.4**
 
 [![Windows](https://img.shields.io/badge/platform-Windows-2367d1?style=for-the-badge&logo=windows&logoColor=white)](#get-started)
-[![Version](https://img.shields.io/badge/version-1.3.3-c99c43?style=for-the-badge)](#updates)
+[![Version](https://img.shields.io/badge/version-1.3.4-c99c43?style=for-the-badge)](#updates)
 [![Languages](https://img.shields.io/badge/languages-7-27364a?style=for-the-badge)](#languages)
 
 [🛒 Get the app on Payhip](https://payhip.com/b/VYhu2) · [🚀 Quick start](#get-started) · [❓ FAQ](FAQ.md) · [📋 Feature status](FEATURES.md) · [📝 Changelog](CHANGELOG.md) · [Languages](#languages)
@@ -21,6 +21,8 @@
 > This GitHub page is for product information, documentation and bug reports. **The ready-to-run Windows app is downloaded from Payhip**; GitHub's **Code → Download ZIP** is not the product installer.
 
 **One-time payment · Keep it permanently · Updates included · No subscription**
+
+**New in 1.3.4** · Foreign Lords and Bloodcrows now use one siege wave, then glory flags. You can also enable a +3 war wagon. [See changes](CHANGELOG.md)
 
 <a id="languages"></a>
 **Interface languages:** English · Español · Deutsch · Polski · Türkçe · Čeština · العربية
@@ -60,7 +62,7 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 
 ### Herramientas de eventos y fortalezas para Goodgame Empire
 
-**Una sola interfaz · Windows · Versión 1.3.3**
+**Una sola interfaz · Windows · Versión 1.3.4**
 
 [🛒 Comprar en Payhip](https://payhip.com/b/VYhu2) · [🚀 Empezar](#cómo-empezar) · [❓ FAQ](FAQ.md) · [📋 Estado](FEATURES.md) · [📝 Cambios](CHANGELOG.md) · [🇬🇧 English](#gge-bot-desktop)
 
@@ -69,6 +71,8 @@ See the [feature status](FEATURES.md) and [changelog](CHANGELOG.md), or read the
 > Esta página de GitHub sirve para consultar información, documentación y reportar errores. **La aplicación para Windows se descarga desde Payhip**; **Code → Download ZIP** de GitHub no es el instalador del producto.
 
 **Un solo pago · Acceso permanente · Actualizaciones incluidas · Sin suscripción**
+
+**Novedades de la 1.3.4** · Extranjeros y Cuervos usan una oleada de asedio y después banderas de gloria. Podés activar el carro de +3 oleadas. [Ver cambios](CHANGELOG.md)
 
 ### Funciones
 
