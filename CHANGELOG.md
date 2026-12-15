@@ -1,5 +1,18 @@
 # Changelog · Registro de cambios
 
+## Version 1.3.3
+
+- Corrected Berimond Invasion troop counts in the activity log; the count now comes from the submitted formation.
+- Shortened Berimond Invasion logs by removing serialized server payloads and construction IDs.
+- Aligned classic Nomad and Samurai camp levels, and Khan camp lookups, with current client and item data.
+- Applied combat-specific PvE/PvP bonus filtering and improved reinforcement-slot allocation in the affected attack plugins.
+
+## Versión 1.3.3
+
+- Corregí el conteo de tropas de Berimond Invasion en el registro; ahora se calcula desde la formación enviada.
+- Simplifiqué los registros de Berimond Invasion y quité los datos serializados del servidor y los IDs de construcciones.
+- Alineé los niveles de campamentos clásicos de nómadas y samuráis, y la búsqueda de campamentos Khan, con los datos actuales del cliente y los items.
+- Ajusté el filtrado de bonus PvE/PvP y el reparto de refuerzos en los plugins de ataque modificados.
 ## Version 1.3.2
 
 - Berimond Invasion now checks the fresh server target data before sending an attack and rejects targets outside the selected faction.
