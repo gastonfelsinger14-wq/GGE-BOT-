@@ -5,6 +5,8 @@
 **Play Goodgame Empire with your plugins on the map.**  
 Jugá con tus plugins a mano en la misma sesión.
 
+[**▶ Full gameplay · Ver juego completo (38 s, 1080p)**](https://raw.githubusercontent.com/gastonfelsinger14-wq/GGE-BOT-/main/media/gge-portable-gameplay.mp4)　 •　 [MP4 en GitHub](media/gge-portable-gameplay.mp4)
+
 [**Get it on Payhip · Comprar en Payhip**](https://payhip.com/b/VYhu2)　 •　 [**▶ Watch demo · Ver demo (34 s)**](https://raw.githubusercontent.com/gastonfelsinger14-wq/GGE-BOT-/main/media/gge-portable-demo.mp4)　 •　 [Español](#español)
 
 ![Windows x64](https://img.shields.io/badge/Windows-x64-193444?style=flat-square) ![Brave](https://img.shields.io/badge/Browser-Brave-e16132?style=flat-square) ![Portable v0.5.1](https://img.shields.io/badge/Portable-0.5.1-187563?style=flat-square)
