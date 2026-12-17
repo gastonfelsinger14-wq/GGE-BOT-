@@ -1,5 +1,16 @@
 # Changelog · Registro de cambios
 
+## GGE BOT PORTABLE 0.5.1
+
+- Move the plugin panel around the map, select a language and switch plugins on or off in the same Brave session.
+- Activate with your Payhip license. Current plugins download at launch.
+- Mové el panel sobre el mapa, elegí el idioma y activá o desactivá plugins en la misma sesión de Brave.
+- Activá el programa con tu licencia de Payhip. Los plugins vigentes se descargan al iniciar.
+
+[▶ Demo](https://raw.githubusercontent.com/gastonfelsinger14-wq/GGE-BOT-/main/media/gge-portable-demo.mp4)
+
+# GGE Bot Desktop
+
 ## Version 1.3.4
 
 - Foreign Lords and Bloodcrows use siege tools in wave one and optional glory flags from wave two. Each sector prioritizes the wall and either the moat or shields based on the spy report.

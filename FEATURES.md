@@ -1,3 +1,20 @@
+# GGE BOT PORTABLE · 0.5.1
+
+[▶ Demo](https://raw.githubusercontent.com/gastonfelsinger14-wq/GGE-BOT-/main/media/gge-portable-demo.mp4) · [Setup / Instalación](README.md)
+
+| Panel | English | Español |
+| --- | --- | --- |
+| Events | Foreign Lords and Bloodcrows, Nomads, Khan, Samurai, Berimond Invasion and Kingdom of Berimond | Extranjeros y Cuervos, Nómadas, Khan, Samuráis, Invasión y Reino de Berimond |
+| Fortresses | Burning Sands, Fire Peaks, Glacier and Storm Islands | Arenas, Cumbres, Glaciar e Islas Tempestuosas |
+| Barons | Empire, Burning Sands, Fire Peaks and Glacier | Imperio, Arenas, Cumbres y Glaciar |
+| Controls | Drag, collapse, search and toggle plugins | Mover, plegar, buscar y activar plugins |
+| Languages | Automatic selection or nine panel languages | Selección automática o nueve idiomas del panel |
+
+Settings vary by plugin. Rift Planner is in development.  
+Las opciones varían según el plugin. El planificador de la Fisura está en desarrollo.
+
+<details><summary>GGE Bot Desktop 1.3.4</summary>
+
 # Feature status · Estado de funciones
 
 Status describes what is included in the current package; **available does not mean bug-free**. Behavior can depend on the game server, event state and the selected plugin settings. Report reproducible problems through [GitHub Issues](https://github.com/gastonfelsinger14-wq/GGE-BOT-/issues/new?template=bug_report.yml).
@@ -27,3 +44,6 @@ El estado indica qué está incluido en el paquete actual; **disponible no signi
 | Actualizaciones dentro de la app con licencia Payhip | Activas | La app consulta periódicamente, descarga y verifica; el usuario confirma el reinicio e instalación. |
 | Copiar datos de diagnóstico | Incluido en 1.3.4 | Informe opcional al portapapeles con datos técnicos básicos; sin registros, nombres de cuenta, credenciales ni envío automático. |
 | Planificador de la Fisura | **En desarrollo** | Todavía no está completo. Los cálculos manuales y avisos de llegada pueden cambiar; no envía ataques ni coordina movimientos de alianza. |
+
+
+</details>

@@ -1,3 +1,25 @@
+# GGE BOT PORTABLE · FAQ
+
+### Is there a subscription? / ¿Hay suscripción?
+
+Pay once for a permanent license with updates included. Each launch requires online validation and downloads the current plugins. The launcher updates separately.
+
+Pagás una sola vez por una licencia permanente con actualizaciones incluidas. Al iniciar, el programa valida la licencia en línea y descarga los plugins vigentes. El lanzador se actualiza por separado.
+
+### Can I change computers? / ¿Puedo cambiar de PC?
+
+The first validation links your Windows profile and device. Before changing either or reinstalling Windows, contact the seller privately via Payhip with proof of purchase to request a transfer.
+
+La primera validación vincula tu perfil de Windows y tu equipo. Antes de cambiar de usuario, PC o reinstalar Windows, solicitá el traslado al vendedor por Payhip con tu comprobante.
+
+### How do I sign in? / ¿Dónde inicio sesión?
+
+Enter the Payhip buyer license in the Spanish launcher. Enter game credentials only in the game window. Keep a single session open. Never post keys, passwords or account details in public issues.
+
+Ingresá la licencia de Payhip en el lanzador en español. Usá tus credenciales del juego únicamente en la ventana del juego. Mantené una sola sesión abierta. Nunca publiques claves, contraseñas ni datos de cuenta en Issues.
+
+<details><summary>GGE Bot Desktop 1.3.4</summary>
+
 # FAQ · GGE Bot Desktop
 
 Answers about purchase, setup, updates, privacy and support.
@@ -159,3 +181,6 @@ Ano. Zaplatíš jednou a přístup k aplikaci ti zůstane. Budoucí aktualizace 
 </details>
 
 </div>
+
+
+</details>
